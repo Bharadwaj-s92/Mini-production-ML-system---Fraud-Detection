@@ -16,7 +16,7 @@ fallback rule → latency/throughput benchmark → PSI/KS drift monitoring.
 ## 1. Setup (Python 3.13)
 
 ```bash
-git clone https://github.com/Bharadwaj-s92/Mini-production-ML-system---Fraud-Detection.git && cd mini-production-ml-system
+git clone https://github.com/Bharadwaj-s92/Mini-production-ML-system---Fraud-Detection.git && cd Mini-production-ML-system---Fraud-Detection
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 python data/fetch_data.py                                # or put Kaggle creditcard.csv in data/
