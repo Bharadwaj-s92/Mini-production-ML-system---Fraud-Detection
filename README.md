@@ -1,6 +1,6 @@
 # Mini Production ML System — Credit Card Fraud Detection
 
-MLME Graded Assignment 1 · Bharadwaj S · 2025EM1200268 · BITS Pilani WILP
+MLME Graded Assignment 1 · Bharadwaj S · 2025EM1200268 · BITS Pilani Digital
 
 An end-to-end fraud scoring system: leak-free temporal split → baseline + LightGBM →
 cost-based threshold → serialized pipeline → FastAPI service with Pydantic validation and a
