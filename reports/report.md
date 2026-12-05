@@ -1,7 +1,7 @@
 ---
 title: "Design & Build a Mini Production ML System: Real-Time Credit Card Fraud Detection"
 subtitle: "ML Model Engineering, Graded Assignment 1 (Option B)"
-author: "Bharadwaj S | Student ID 2025EM1200268 | M.Sc. Data Science & AI, BITS Pilani WILP"
+author: "Bharadwaj S | Student ID 2025EM1200268 | M.Sc. Data Science & AI, BITS Pilani Digital"
 date: "5 December 2026"
 ---
 
